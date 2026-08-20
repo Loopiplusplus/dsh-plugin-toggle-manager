@@ -1,0 +1,8 @@
+# dsh-plugin-toggle bundle patch: registers the plugin-toggle service row.
+# This row is inserted by the bundle and can be further configured by the
+# profile's own cordis.patch.yml.
+
+- insert:
+    - id: plugin-toggle
+      name: 'dsh-plugin-toggle-manager'
+

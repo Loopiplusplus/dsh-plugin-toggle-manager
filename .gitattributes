@@ -1,0 +1,10 @@
+# Keep source text files consistent across Windows, macOS, and Linux clones.
+* text=auto eol=lf
+
+# Generated npm archives and common binary assets must not be line-ending normalized.
+*.tgz binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary

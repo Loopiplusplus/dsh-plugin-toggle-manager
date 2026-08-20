@@ -1,0 +1,43 @@
+# npm / pnpm output and package artifacts
+node_modules/
+.pnpm-store/
+.npm/
+npm-cache/
+.npm-cache/
+*.tgz
+pack-dry-run-*.json
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local DSH profile data, generated presets, and recovery files
+.dsh/
+dsh-plugin-toggle.presets.json
+*.bak
+*.bak-*
+*.before-*.bak
+
+# Test and build output
+coverage/
+.nyc_output/
+dist/
+.tmp/
+tmp/
+*.orig
+*.rej
+
+# Local environment, editor, and operating-system files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Internal release notes are kept local only.
+PUBLISHING.md
+CHANGELOG.md
+
