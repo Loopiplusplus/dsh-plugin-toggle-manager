@@ -57,5 +57,13 @@
       ],
       "platform": "web"
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Loopiplusplus/dsh-plugin-toggle-manager.git"
+  },
+  "homepage": "https://github.com/Loopiplusplus/dsh-plugin-toggle-manager#readme",
+  "bugs": {
+    "url": "https://github.com/Loopiplusplus/dsh-plugin-toggle-manager/issues"
   }
 }
